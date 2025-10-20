@@ -5,13 +5,7 @@
   --foreground: #171717;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
+/* 🌙 Tema escuro automático */
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
@@ -19,8 +13,24 @@
   }
 }
 
+/* 🪷 Paleta visual inspirada no Método C.A.L.M.A. */
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  @apply bg-[#f8faf9] text-[#1f2937];
 }
+
+/* Ajustes básicos globais */
+h1, h2, h3 {
+  @apply font-semibold text-[#304b3c];
+}
+
+a {
+  @apply text-[#5b7c5b] hover:text-[#2b5034] transition-colors;
+}
+
+main {
+  @apply max-w-4xl mx-auto p-6;
+}
+
